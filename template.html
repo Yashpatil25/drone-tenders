@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Drone tenders that ask for a foreign make</title>
+<meta name="description" content="30 recent drone tenders on India's Government e-Marketplace, read by hand: buyer, quantity, deadline and whether the text points to a foreign make. With a checker for your own tender.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfcfd,#12161c);--ink:light-dark(#141a22,#edf1f5);--dim:light-dark(#566273,#a4b0bf);--line:light-dark(#d3dae2,#333d4a);--hit:light-dark(#8a3d00,#ffb070);--hitbg:light-dark(#fdeedd,#3a2614);--act:light-dark(#1f5fa8,#7fb4ee)}
+*{box-sizing:border-box;min-width:0} body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Libre Franklin",system-ui,sans-serif}
+main{max-width:1020px;margin:auto;padding:36px 16px 56px} h1{font-weight:800;font-size:clamp(30px,4.6vw,46px);line-height:1.1;letter-spacing:-.02em;margin:0 0 14px;max-width:22ch;text-wrap:balance} h2{font-size:23px;line-height:1.25;margin:46px 0 8px}
+p,ul{max-width:68ch;margin:0 0 12px} li{margin-bottom:6px} a{color:inherit} .dim{color:var(--dim)} .lead{font-size:19px} :focus-visible{outline:3px solid var(--act);outline-offset:2px}
+.scroll{overflow-x:auto} table{border-collapse:collapse;font-size:16px;width:100%;min-width:860px} th,td{text-align:left;vertical-align:top;padding:10px 12px;border-bottom:1px solid var(--line)} tbody th{font-weight:600;width:210px} th:first-child{padding-left:0} thead th{border-bottom:2px solid var(--ink);white-space:nowrap} .n{text-align:right;font-variant-numeric:tabular-nums} time{white-space:nowrap}
+small{display:block;font-weight:400;color:var(--dim);font-size:14px;line-height:1.4} td.hit{background:var(--hitbg)} .hit b{color:var(--hit)}
+label{font-weight:600;display:block;margin:0 0 6px} textarea{width:100%;height:120px;padding:10px;font:inherit;font-size:16px;color:inherit;background:transparent;border:1px solid var(--dim);border-radius:4px;resize:vertical} input[type=file]{font:inherit;font-size:16px;max-width:100%;color:inherit}
+.file{margin:12px 0} #out{margin-top:14px;padding:14px 16px;border:1px solid var(--line);border-radius:4px;overflow-wrap:anywhere} #out.hit{background:var(--hitbg);border-color:var(--hit)} #out p:last-child{margin:0} mark{background:none;color:inherit;font-weight:800}
+</style></head><body><main>
+<h1>Seven of 30 recent drone tenders point to a foreign make</h1>
+<p class="lead">Six of the seven are Chinese. Most never spell out the brand. They give a model name or copy a product's spec sheet, so a search for “DJI” would find none of them.</p>
+<p>These are the 30 most recent tenders for drones and drone parts on the Government e-Marketplace (GeM), read by hand on 29 December 2026. Five of them ban Chinese parts, and two of those five also ask for a Chinese make's product.</p>
+
+<h2>Check a tender</h2>
+<label for="t">Paste the tender text</label>
+<textarea id="t" spellcheck="false">Brushless motor 2807, BLS 35A Mini V2 speed controller, TF-Luna distance sensor. No Chinese product accepted.</textarea>
+<div class="file"><label for="f">Or open its PDF</label><input id="f" type="file" accept="application/pdf"></div>
+<div id="out" role="status"></div>
+<p class="dim" style="margin-top:12px">The file stays in your browser. Open the specification PDF linked inside the bid as well, because that is where most of the model names were.</p>
+
+<h2>The 30 tenders</h2>
+<p>To open one, search its number on GeM. Deadlines were correct on 29 December and are often extended.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="The 30 tenders"><table><thead><tr><th>Tender</th><th>Buyer</th><th class="n">Quantity</th><th>Closes</th><th>Points to a foreign make?</th><th>Buyer's own rule on origin</th></tr></thead><tbody>
+{{ROWS}}
+</tbody></table></div>
+
+<h2>How far to trust the checker</h2>
+<ul><li><b>It misses things.</b> I wrote its rules from these 30 tenders, where it catches the five that name a model. I then fixed the rules and tried ten more tenders. Three pointed to a foreign make and it caught one. I have since added the two it missed.</li>
+<li><b>It raised no false alarm</b> in any of the 40.</li>
+<li><b>It cannot spot a copied spec sheet.</b> The two in the table took a person comparing sizes and weights with the <a href="https://drdrone.ca/pages/tello-technical-specifications">Tello</a> and <a href="https://siyi.biz/en/product/hand-gcs/uni-rc7/spec/">UniRC 7 Pro</a> sheets.</li>
+<li><b>Scans are harder.</b> Many specifications are photos of paper. The checker reads them, slowly, and can drop words.</li></ul>
+
+<h2>What this does and doesn't show</h2>
+<ul><li><b>Pointing to a make is not proof of a rule broken.</b> Some buyers may accept an equivalent. I read the text and did not contact anyone.</li>
+<li><b>What I left out.</b> Services, repairs, upgrades, training, simulators, payloads, books, tools and anti-drone equipment. I also ignored foreign brands on ordinary items such as printers, and foreign chips inside a part.</li>
+<li><b>What I couldn't read.</b> 16 of the 30 have a separate conditions file on a part of GeM that asks for a login, so I did not open those.</li>
+<li><b>Origin rules.</b> The last column shows only what the buyer typed. GeM's standard Make in India and land-border clauses are in nearly every bid and are not counted.</li>
+<li><b>It does not update itself.</b> GeM checks for human visitors and restricts reuse of its content, so I add tenders by hand and keep the descriptions in my own words.</li></ul>
+<p>The idea came from a post by Rahul P. Yadav of Kinetic Foundry, who wrote that government tenders asked for Chinese drones or parts 355 times in 2026. That count is from the Drone Federation of India, an industry body, and <a href="https://theprint.in/defence/industry-body-raises-alarm-689-tenders-for-chinese-drones-parts-floated-since-2021-84-by-army/3105003/">runs to 19 November</a>. Its list of 16 brands is the base of the checker. My 30 are a small recent sample and can't confirm or refute its count.</p>
+<p>Source: Government e-Marketplace, gem.gov.in. This page is not connected with GeM. By <a href="https://yashpatil25.github.io/Portfolio/">Yash Patil</a>. <a href="https://github.com/Yashpatil25/drone-tenders">Code and data</a>.</p>
+</main><script type="module">
+import {check} from './flag.js';
+const $=i=>document.getElementById(i),out=$('out'),esc=s=>s.replace(/[&<>"]/g,c=>'&#'+c.charCodeAt(0)+';');
+const quote=x=>{const i=x.near.indexOf(x.word);return'<small>…'+esc(x.near.slice(0,i))+'<mark>'+esc(x.word)+'</mark>'+esc(x.near.slice(i+x.word.length))+'…</small>'};
+const kind={dfi:'Chinese, on the Drone Federation list',cn:'Chinese',other:'foreign, not Chinese'};
+function show(text){if(!text.trim()){out.className='';out.innerHTML='<p>Nothing to check yet.</p>';return}
+  const r=check(text),rule=[...r.bans,...r.indian];out.className=r.makes.length?'hit':'';
+  out.innerHTML=(r.makes.length?'<p><b>Points to a foreign make</b></p>'+r.makes.map(m=>`<p>${esc(m.make)} (${kind[m.group]})${quote(m)}</p>`).join(''):'<p><b>No foreign make found.</b> That is not proof there isn\'t one.</p>')
+    +(rule.length?`<p><b>The buyer also has a rule on origin</b>${rule.slice(0,4).map(quote).join('')}</p>`:'')}
+$('t').addEventListener('input',()=>show($('t').value));show($('t').value);
+let job=0;
+$('f').addEventListener('change',async()=>{const file=$('f').files[0],me=++job;if(!file)return;const say=s=>{if(me==job){out.className='';out.innerHTML=`<p>${s}</p>`}};
+  try{say('Reading the PDF…');
+    const base='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/4.10.38/',pdf=await import(base+'pdf.min.mjs');pdf.GlobalWorkerOptions.workerSrc=base+'pdf.worker.min.mjs';
+    const doc=await pdf.getDocument({data:await file.arrayBuffer()}).promise;let all='',ocr;
+    for(let i=1;i<=doc.numPages&&me==job;i++){const page=await doc.getPage(i);let t=(await page.getTextContent()).items.map(x=>x.str+(x.hasEOL?'\n':' ')).join('');
+      if(t.trim().length<20){say(`Page ${i} of ${doc.numPages} is a scan. Reading it…`);
+        ocr??=await (await import('https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.esm.min.js')).default.createWorker('eng');
+        const v=page.getViewport({scale:1700/page.getViewport({scale:1}).width}),c=document.createElement('canvas');c.width=v.width;c.height=v.height;
+        await page.render({canvasContext:c.getContext('2d'),viewport:v}).promise;t=(await ocr.recognize(c)).data.text}
+      all+=t+'\n'}
+    ocr?.terminate();if(me==job){$('t').value=all.trim();show(all)}
+  }catch(e){say('I could not read that PDF. Paste its text instead.');console.error(e)}});
+for(const t of document.querySelectorAll('time'))if(new Date(t.dateTime)<new Date())t.insertAdjacentHTML('afterend','<small>Closed</small>');
+</script></body></html>

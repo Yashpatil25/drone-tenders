@@ -1,0 +1,31 @@
+bid,buyer,item,qty,closes,hand,make,evidence,origin,origin_note,auto,attachment
+8447709,Indian Army,Drone electronics and spares,37,2027-01-08 12:00,named,RadioMaster,"Asks the seller to confirm whether it means the RadioMaster Nomad. Also lists an RP3 receiver.",,,yes,yes
+8446365,Indian Army,FPV frames and motors,20,2027-01-07 18:00,named,GEPRC,"Asks for a GEP-Mark4-10 frame, with GEPRC's measurements.",,,yes,yes
+8444920,Indian Army,Drone components,16,2027-01-07 18:00,named,"SpeedyBee, RunCam, Benewake","Lists a BLS 35A Mini V2, a “Run Camera” and a TF-Luna sensor.",ban,No Chinese product allowed,yes,no
+8389798,Indian Army,Small training drones with battery and charger,2,2026-12-30 14:00,named,BETAFPV,"Asks for a LAVA 1S 300 mAh battery, a BETAFPV product.",ban,Seller must declare it is not of Chinese origin,yes,yes
+8323083,Indian Army,Parts for long-range drones,331,2027-01-16 13:00,named,CubePilot (not Chinese),"Asks for a Cube Orange Plus flight controller and Here4 GPS.",india,Only the radio transmitter must be Indian make,yes,yes
+8442086,Indian Army,“BCI drone (customised)”,1,2027-01-05 18:00,spec,DJI/Ryze Tello,"Names no product. Weight, size, camera, viewing angle, speed and battery are the Tello's. Range and flight time are higher.",,,no,no
+8329698,Indian Army,Thermite drones,47,2027-01-19 13:00,spec,SIYI UniRC 7 Pro,"Names no product. The controller's size, weight, screen, 2.4 GHz band and connections are the UniRC 7 Pro's.",,,no,yes
+8155380,Indian Army,Parts for 13-inch surveillance drones,178,2026-12-31 12:00,none,,,india,Made in India,no,no
+8450536,CSIR,Survey drone,1,2027-01-19 15:00,none,,,,,no,yes
+8450060,CSIR,Survey drone,1,2027-01-19 17:00,none,,,,,no,yes
+8300930,"Home Department, Gujarat",Surveillance drones,2,2026-12-30 16:00,none,,,,,no,yes
+8405436,Indian Army,Surveillance drones,50,2027-01-08 16:00,none,,,,,no,yes
+8450057,Geology and Mining department,Surveillance drone,1,2027-01-08 16:00,none,,,,,no,yes
+8269905,Indian Army,Surveillance drone,1,2027-01-09 13:00,none,,"Asks for one product by name, the Bhairav 5 K MS. I could not find its maker.",,,no,no
+8447955,Indian Army,Survey and surveillance drone,1,2027-01-08 13:00,none,,,india,Make in India certificate,no,no
+8383454,Indian Army,Tethered drone with docking platform,6,2027-01-08 10:00,none,,,,,no,no
+8393522,Indian Army,Logistics drone,1,2027-01-08 12:00,none,,,,,no,yes
+8445402,Indian Army,Propellers and drone workshop supplies,393,2027-01-18 16:00,none,,,,,no,no
+8322596,Indian Army,5-inch FPV drones,3,2027-01-07 16:00,none,,,,,no,yes
+8436308,"Home Department, Rajasthan",Rescue drones,7,2027-01-13 15:00,none,,,,,no,yes
+8388931,Indian Army,Parts for a surveillance drone,40,2027-01-07 14:00,none,,,,,no,yes
+8440676,Indian Army,FPV goggles and flight software,2,2027-01-07 13:00,none,,,,,no,no
+8444010,"Home Department, Madhya Pradesh",Survey drone,1,2027-01-07 13:00,none,,,,,no,no
+8443333,Indian Army,Mini training drones,21,2027-01-08 12:00,none,,"Uses DM002 as its model reference, a kit sold under several names. I could not find its maker.",both,No Chinese component and Make in India certificates,no,no
+8247441,Indian Army,Catapult-launched fixed-wing drone,1,2027-01-06 20:00,none,,,,,no,no
+8441231,Indian Army,5-inch propellers and training stores,26,2027-01-06 16:00,none,,,,,no,yes
+8442652,Indian Army,"FPV propellers, antennas, cameras and receivers",51,2027-01-06 12:00,none,,,,,no,no
+8439416,Indian Army,Drone monitor and drop mechanism with office items,204,2027-01-05 14:00,none,,,,,no,no
+8240062,Indian Army,Parts for a fixed-wing VTOL drone,11,2027-01-16 13:00,none,,,both,Key electronics must be Indian with no critical Chinese parts,no,yes
+8439996,Indian Army,Drone component kits,15,2027-01-05 21:00,none,,,both,Not of Chinese origin and made in India,no,no

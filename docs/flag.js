@@ -33,12 +33,15 @@ export const RULES = [
   [/\b(MN\d{4}|AM\d{3})\b/g, "T-Motor", "dfi"],
   [/\bLAVA\b/g, "BETAFPV", "cn"],
   [/\bTF-?(luna|mini)\b/gi, "Benewake", "cn"],
+  // added after the ten-tender test, which missed these
+  [/\bM100 ?Pro\b/gi, "HGLRC", "dfi"],
+  [/\bair unit 0?[34]\b|\bO[34]( lite| pro)? air unit\b|\bgoggles? ?v?3\b/gi, "DJI", "dfi"],
   [/\b(cube ?orange|here ?[34])\b/gi, "CubePilot", "other"],
 ];
 // The buyer's own words on origin. GeM's standard Make in India and land-border
 // clauses appear in almost every bid, so they must not match here.
 export const BANS = /\b(no|non|not|without)\b[- ]?[^.;]{0,40}\bchin(a|ese)\b/gi;
-export const INDIAN = /\bmade in india\b|\borigin\W{1,3}india\b|\bindian[- ]make\b|\bmake in india certificate\b|\bof MII\b/gi;
+export const INDIAN = /\bmade in india\b|\borigin\W{1,3}india\b|\bindian[- ]make\b|\bmake in india certificate\b|\bmake in india (\(MI+\) ?)?mandatory\b|\bof MII\b/gi;
 
 export function check(raw) {
   const text = raw.replace(/\s+/g, " ");
